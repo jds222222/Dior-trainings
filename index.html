@@ -51,7 +51,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 </header>
 
 <style>
-.route{position:relative;padding:96px 0 32px}
+.route{position:relative;padding-block:96px 32px}
 .route::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:4px;margin-left:-2px;background:radial-gradient(circle,var(--line) 1.6px,transparent 2px) center top/4px 12px repeat-y}
 .st{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:96px;margin-bottom:88px}
 .st .node{position:absolute;left:50%;top:6px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:background .5s,border-color .5s,transform .5s}
@@ -67,7 +67,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <section class="route wrap" id="common"></section>
 
 <style>
-.fork{padding:24px 0 56px;position:relative}
+.fork{padding-block:24px 56px;position:relative}
 .fork svg.paths{display:block;width:100%;height:auto;max-height:220px}
 .fork .q{text-align:center;margin-bottom:8px}
 .fork .q h2{font-size:clamp(30px,4vw,44px);line-height:1.1;margin-top:8px}
@@ -139,7 +139,8 @@ path.br{fill:none;stroke-width:4;stroke-linecap:round;stroke-dasharray:0 12;tran
 </section>
 
 <style>
-.merge{padding:0 0 40px}
+.merge{padding-bottom:40px}
+@media(max-width:760px){.fork svg.paths,.merge{display:none}.fork{padding-top:8px}.picks{gap:12px}.pick{min-height:0;padding:22px 20px}.pick h3{font-size:30px}.route{padding-block:64px 24px}.st{margin-bottom:56px}.hero .txt{margin-top:56px}.hero{padding-bottom:64px}.vals{padding:72px 0}.pf{padding:24px}.nm{padding:12px 14px}.nm b{font-size:19px}}
 .merge svg{display:block;width:100%;height:auto;max-height:180px}
 </style>
 <section class="merge wrap" aria-hidden="true">
@@ -203,6 +204,42 @@ path.br{fill:none;stroke-width:4;stroke-linecap:round;stroke-dasharray:0 12;tran
  </div>
 </section>
 
+<style>
+@media(max-width:600px){
+body{font-size:14px}
+.wrap{padding:0 18px}
+.hero{padding:20px 0 40px}.hero .logo{height:16px}
+.hero .art,.hero .cue{display:none}
+.hero .txt{margin-top:40px}
+.hero h1{font-size:30px;margin:10px 0 8px}.hero p{font-size:14px}
+.meta{font-size:10.5px;letter-spacing:.05em}
+.route{padding-block:40px 8px}
+.route::before{left:8px}
+.st{padding-left:30px;margin-bottom:32px}.st .node{left:8px;width:12px;height:12px;margin-left:-6px;top:3px}
+.st h3{font-size:21px;margin:2px 0 4px}.st p{font-size:14px}.st .tw{margin-top:4px}
+.st .card{opacity:1;transform:none}
+.fork{padding-block:8px 32px}
+.picks{grid-template-columns:1fr 1fr;gap:8px}
+.pick{padding:14px;min-height:0}.pick .meta,.pick p,.pick::after{display:none}
+.pick h3{font-size:22px}
+.apps.big{margin-top:10px;gap:5px}.apps.big img{width:18px;height:18px}
+#branch{margin-top:28px}
+.fork .q h2{font-size:24px}
+.lvl{margin:12px 0 4px}.lv{padding:6px 8px}.lv span{font-size:12px}.lv i{width:14px;height:14px}.lvl b{width:16px}
+.bnote{display:none}
+.cur{margin-bottom:16px}.tog{min-height:36px;font-size:12px}
+.sc{gap:8px}.s{padding:14px}.s .meta{display:none}.s h4{font-size:18px;margin:0 0 4px}.s p{font-size:13px}.s .lw{margin-top:8px;font-size:12px}
+.apps{margin-top:8px}.apps img{width:18px;height:18px}.apps span{font-size:11px}
+.vals{padding:48px 0}.vals h2{font-size:24px;margin-bottom:6px}.vals .sub{font-size:13px;margin-bottom:24px}
+.px{gap:16px}.nm{padding:10px 12px;min-height:0}.nm b{font-size:16px}.nm small{font-size:11px}
+.pf{padding:18px}.pf h3{font-size:24px}.pf .role{margin:2px 0 14px;font-size:13px}
+.know{margin-bottom:16px;padding-left:12px}.know p{font-size:17px}
+.attrs{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:12px 0}.attrs .val{font-size:14px}.d5{gap:4px}.d5 i{width:9px;height:9px}
+.pf li{padding:3px 0 3px 16px;font-size:14px}.pf li::before{top:11px}
+.go{margin-top:16px;min-height:40px;font-size:12px}.flag{display:none}
+.foot{margin-top:32px;font-size:11px}
+}
+</style>
 <script>
 {
 const COMMON=[
