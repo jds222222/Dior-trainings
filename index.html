@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dream AI ExCo session map</title>
+<meta name="claude:search" content="A scrolling map of a two-hour one-to-one AI training for executives. A dotted line runs down the page through the common steps, then forks: the reader picks MAIA or Copilot and a level to see the matching scenarios, before the paths merge again. Navy, white and orange with a dot texture, like an interactive consulting storyboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Spectral:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0A1636);--ink:light-dark(#0A1636,#fff);--sub:light-dark(#E8EEF3,#1C2642);--line:light-dark(#B3BDC7,#2C3752);--slate:light-dark(#5B6472,#B3BDC7);--navy:#0A1636;--or:#FF6436}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Spectral,Georgia,serif;font-weight:400;letter-spacing:-.02em;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.meta{font-size:12px;line-height:16px;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.dots{background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1.2px);background-size:14px 14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background-color:var(--navy);color:#fff;padding:32px 0 96px;position:relative;overflow:hidden}
+.hero .logo{height:20px;width:auto;display:block}
+.hero .art{position:absolute;right:-40px;bottom:-30px;width:min(46vw,520px);opacity:.95}
+.hero .txt{position:relative;margin-top:120px;max-width:640px}
+.hero .eb{display:flex;gap:10px;align-items:center;color:#B3BDC7}
+.hero .eb::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--or)}
+.hero h1{font-size:clamp(38px,5.4vw,60px);line-height:1.04;margin:16px 0 12px}
+.hero p{color:#B3BDC7;font-size:17px;margin:0;max-width:520px}
+.hero .cue{margin-top:56px;color:#7D8EA2;font-size:13px;display:flex;gap:10px;align-items:center}
+.hero .cue i{width:6px;height:6px;border-radius:50%;background:var(--or);animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+@media(max-width:700px){.hero .art{opacity:.35;width:80vw}.hero .txt{margin-top:72px}}
+</style>
+<header class="hero dots">
+ <div class="wrap">
+  <svg class="logo" viewBox="0 0 400 49" role="img" aria-label="Artefact"><g fill="#fff"><path d="M105.773 47.6104H95.2861L83.1107 30.6202H69.7504V47.6104H61.2301V0.59752H87.522C90.547 0.59752 93.2947 1.35376 95.8407 2.71499C103.832 7.202 105.697 17.5625 99.8235 24.5703C97.9582 26.7886 95.7146 28.4271 92.7905 29.5363L105.773 47.6104ZM93.5215 18.596C94.9584 15.6719 94.177 12.4957 91.7066 10.5547C90.1689 9.21864 88.2279 8.61365 86.1356 8.4624H69.8009V23.0578H85.7827C89.0093 23.0578 91.9334 21.5201 93.5215 18.596Z"/><path d="M196.975 27.444L170.734 27.4692L170.708 39.6699H200.681V47.6104H162.138V0.59752H200.429V8.51282H170.734L170.708 19.6547H197L196.975 27.444Z"/><path d="M318.326 36.1407C324.88 40.9051 334.611 41.3336 341.795 37.3003L346.962 33.8972L351.097 40.9051C341.543 48.3918 328.939 50.5093 317.923 45.8458C308.344 41.7873 302.672 32.4856 303.554 22.1503C304.437 11.6638 312.453 3.6981 322.511 1.02605C332.594 -1.59558 343.307 0.874811 351.424 7.65575L346.206 14.6888C344.341 13.1259 342.375 11.8403 340.181 10.6555C336.904 8.96657 333.35 8.26074 329.594 8.33636C324.628 8.43719 319.914 10.3782 316.486 13.9073C310.411 20.2093 311.091 30.8723 318.351 36.166L318.326 36.1407Z"/><path d="M248.374 20.9151L248.399 28.8304H222.46V47.6104H213.688V0.59752H251.298L251.323 8.63886H222.46V20.9151H248.374Z"/><path d="M276.153 9.84884L258.659 47.5852L249.735 47.6104L271.818 0.59752H280.918L302.924 47.5852L293.673 47.6104L276.153 9.84884Z"/><path d="M26.4432 9.82364L8.89841 47.6104L0 47.5852L22.0822 0.59752H31.1822L53.1888 47.5852H43.9123L26.4432 9.82364Z"/><path d="M134.913 47.5852L126.191 47.6104V8.63886H108.999V0.59752H152.508L152.533 8.63886H134.913V47.5852Z"/><path d="M382.38 47.5852L373.683 47.6104V8.63886H356.491V0.59752H399.975L400 8.63886H382.38V47.5852Z"/></g></svg>
+  <svg class="art" viewBox="0 0 400 360" aria-hidden="true"><defs><pattern id="pd" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.1" fill="#fff"/></pattern><linearGradient id="fd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".25"/><stop offset=".35" stop-color="#fff"/></linearGradient><mask id="mk"><rect width="400" height="360" fill="url(#fd)"/></mask></defs><path d="M165 0h70l165 360h-78L200 92 78 360H0z" fill="url(#pd)" mask="url(#mk)"/></svg>
+  <div class="txt">
+   <div class="eb meta">Artefact for Dior · Dream AI · ExCo 1:1</div>
+   <h1>Personalized training based on level and tool preference</h1>
+   <p>The first 40 minutes are the same for everyone. Then the session splits by tool and level.</p>
+   <div class="cue"><i></i>Follow the line</div>
+  </div>
+ </div>
+</header>
+
+<style>
+.route{position:relative;padding:96px 0 32px}
+.route::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:4px;margin-left:-2px;background:radial-gradient(circle,var(--line) 1.6px,transparent 2px) center top/4px 12px repeat-y}
+.st{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:96px;margin-bottom:88px}
+.st .node{position:absolute;left:50%;top:6px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:background .5s,border-color .5s,transform .5s}
+.st.on .node{background:var(--or);border-color:var(--or);transform:scale(1.15)}
+.st .card{grid-column:var(--c);text-align:var(--a);opacity:.25;transform:translateY(24px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
+.st.on .card{opacity:1;transform:none}
+.st h3{font-size:clamp(26px,3vw,32px);line-height:1.15;margin:6px 0 8px}
+.st p{margin:0;color:var(--slate);max-width:420px;display:inline-block}
+.st .tw{display:block;margin-top:10px;color:var(--ink)}
+@media(max-width:760px){.route::before{left:20px}.st{grid-template-columns:1fr;gap:0;padding-left:52px}.st .node{left:20px}.st .card{grid-column:1;text-align:left}}
+</style>
+<main>
+<section class="route wrap" id="common"></section>
+
+<style>
+.fork{padding:24px 0 56px;position:relative}
+.fork svg.paths{display:block;width:100%;height:auto;max-height:220px}
+.fork .q{text-align:center;margin-bottom:8px}
+.fork .q h2{font-size:clamp(30px,4vw,44px);line-height:1.1;margin-top:8px}
+.picks{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:-8px}
+.pick{border:0;border-radius:4px;background:var(--sub);padding:28px 24px;text-align:left;min-height:150px;position:relative;overflow:hidden;transition:background .3s,color .3s}
+.pick h3{font-size:34px;line-height:1}
+.pick p{margin:10px 0 0;font-size:14px;color:var(--slate);max-width:300px}
+.pick::after{content:"";position:absolute;right:-10px;bottom:-10px;width:120px;height:120px;background:radial-gradient(circle,var(--line) 1.4px,transparent 1.8px) 0 0/10px 10px;opacity:.7}
+.pick:hover{background:light-dark(#D5DCE6,#2C3752)}
+.pick[aria-pressed=true]{background:var(--navy);color:#fff}
+.pick[aria-pressed=true] p{color:#B3BDC7}
+.pick[aria-pressed=true]::after{background:radial-gradient(circle,var(--or) 1.4px,transparent 1.8px) 0 0/10px 10px}
+.pick[aria-pressed=false].dim{opacity:.45}
+path.br{fill:none;stroke-width:4;stroke-linecap:round;stroke-dasharray:0 12;transition:stroke .4s,opacity .4s}
+#branch{display:none;margin-top:56px}
+#branch.on{display:block;animation:up .7s cubic-bezier(.16,1,.3,1)}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.lvl{display:flex;align-items:center;gap:0;justify-content:center;margin:20px 0 8px;flex-wrap:wrap}
+.lv{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:10px;padding:8px 18px;min-height:44px}
+.lv i{width:18px;height:18px;border-radius:50%;border:2px solid var(--line);background:var(--bg);transition:all .3s}
+.lv span{font-size:13px;font-weight:500;color:var(--slate)}
+.lv[aria-pressed=true] i{background:var(--or);border-color:var(--or);transform:scale(1.25)}
+.lv[aria-pressed=true] span{color:var(--ink)}
+.lvl b{width:56px;height:4px;margin-bottom:26px;background:radial-gradient(circle,var(--line) 1.6px,transparent 2px) 0 center/12px 4px repeat-x}
+.cur{display:flex;justify-content:center;margin-bottom:32px}
+.tog{border:1px solid var(--line);background:none;border-radius:4px;min-height:40px;padding:0 14px;font-size:13px;font-weight:500;display:flex;gap:10px;align-items:center}
+.tog i{width:28px;height:16px;border-radius:2px;background:var(--line);position:relative;transition:background .3s}
+.tog i::after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:1px;background:var(--bg);transition:left .3s}
+.tog[aria-pressed=true] i{background:var(--navy)}
+.tog[aria-pressed=true] i::after{left:14px}
+.sc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.s{border-top:4px solid var(--navy);background:var(--sub);padding:20px;border-radius:0 0 4px 4px;animation:up .6s cubic-bezier(.16,1,.3,1) backwards}
+.s:nth-child(2){animation-delay:.08s}.s:nth-child(3){animation-delay:.16s}
+.s h4{font-size:22px;line-height:1.2;margin:6px 0 8px}
+.s p{margin:0;font-size:14px}
+.s .lw{margin-top:12px;font-size:13px;color:var(--slate)}
+.s.up{border-top-color:var(--or)}
+.apps{display:flex;align-items:center;gap:6px;margin-top:14px}
+.apps span{font-size:12px;color:var(--slate);margin-right:4px}
+.apps img{width:22px;height:22px;display:block}
+.apps.big{margin-top:18px;gap:10px;position:relative;z-index:1}
+.apps.big img{width:30px;height:30px;transition:transform .3s}
+.pick[aria-pressed=true] .apps.big img{animation:pop .5s cubic-bezier(.16,1,.3,1) backwards}
+.pick[aria-pressed=true] .apps.big img:nth-child(2){animation-delay:.06s}.pick[aria-pressed=true] .apps.big img:nth-child(3){animation-delay:.12s}.pick[aria-pressed=true] .apps.big img:nth-child(4){animation-delay:.18s}.pick[aria-pressed=true] .apps.big img:nth-child(5){animation-delay:.24s}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.8)}}
+.pick.dim .apps.big{filter:grayscale(1)}
+.bnote{text-align:center;color:var(--slate);font-size:14px;margin:20px auto 0;max-width:560px}
+@media(max-width:760px){.picks,.sc{grid-template-columns:1fr}.lvl b{width:20px}}
+</style>
+<section class="fork wrap" id="fork">
+ <svg class="paths" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true">
+  <path class="br" id="pm" d="M500 0 V40 C500 120 250 100 250 200"/>
+  <path class="br" id="pc" d="M500 0 V40 C500 120 750 100 750 200"/>
+ </svg>
+ <div class="picks">
+  <button class="pick" id="b-maia" data-t="maia" aria-pressed="false"><span class="meta">Everyone has it</span><h3>MAIA</h3><p>Secure, several models, works on what they upload.</p></button>
+  <button class="pick" id="b-copilot" data-t="copilot" aria-pressed="false"><span class="meta">Licence holders</span><h3>Copilot</h3><p>Connected to their own mail, meetings and files.</p><span class="apps big" aria-label="Outlook, Teams, Word, PowerPoint, Excel"><img src="icons/outlook.png" alt=""><img src="icons/teams.png" alt=""><img src="icons/word.png" alt=""><img src="icons/powerpoint.png" alt=""><img src="icons/excel.png" alt=""></span></button>
+ </div>
+ <div class="q" id="hint" style="margin-top:28px"><span class="meta">0:40 · Your turn: pick the tool the executive leans on</span></div>
+
+ <div id="branch">
+  <div class="q"><span class="meta">Then it depends on their level</span><h2 id="bt"></h2></div>
+  <div class="lvl" id="lvl"></div>
+  <p class="bnote" style="margin:0 auto 16px">Most executives land on Practitioner.</p><div class="cur"><button class="tog" id="cur" aria-pressed="false"><i></i>Curious: go one level up</button></div>
+  <div class="sc" id="sc"></div>
+  <p class="bnote">They pick one option. We build it in 15-minute blocks. An easier and a harder version are ready for each.</p>
+ </div>
+</section>
+
+<style>
+.merge{padding:0 0 40px}
+.merge svg{display:block;width:100%;height:auto;max-height:180px}
+</style>
+<section class="merge wrap" aria-hidden="true">
+ <svg viewBox="0 0 1000 180" preserveAspectRatio="none">
+  <path class="br" id="mm" d="M250 0 C250 90 500 70 500 150 V180"/>
+  <path class="br" id="mc" d="M750 0 C750 90 500 70 500 150 V180"/>
+ </svg>
+</section>
+<section class="route wrap" id="end" style="padding-top:24px"></section>
+</main>
+
+<style>
+.vals{background-color:var(--navy);color:#fff;padding:96px 0}
+.vals h2{font-size:clamp(30px,4vw,44px);line-height:1.1;margin:8px 0 12px;max-width:640px}
+.vals .meta{color:#B3BDC7}
+.vals .sub{color:#B3BDC7;margin:0 0 48px;max-width:560px}
+.px{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:40px;align-items:start}
+.names{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.nm{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;align-content:start;text-align:left;border:0;border-left:2px solid transparent;background:rgba(255,255,255,.04);color:#fff;padding:14px 16px;border-radius:0 4px 4px 0;min-height:64px;transition:background .25s,border-color .25s}
+.nm:hover{background:rgba(255,255,255,.08)}
+.nm[aria-selected=true]{background:#1C2642;border-left-color:var(--or)}
+.nm b{font-family:Spectral,Georgia,serif;font-weight:400;font-size:21px;line-height:1.15}
+.nm small{grid-column:1;font-size:13px;color:#B3BDC7}
+.nm em{grid-row:1/3;grid-column:2;font-style:normal;font-size:12px;color:#B3BDC7;border:1px solid #2C3752;border-radius:4px;padding:4px 8px;white-space:nowrap}
+.pf{background:#1C2642;border-radius:4px;padding:32px;animation:up .5s cubic-bezier(.16,1,.3,1)}
+.pf h3{font-size:clamp(30px,3.4vw,40px);line-height:1.05}
+.pf .role{color:#B3BDC7;margin:6px 0 24px}
+.know{border-left:2px solid var(--or);padding:4px 0 4px 16px;margin:0 0 28px}
+.know p{font-family:Spectral,Georgia,serif;font-size:22px;line-height:1.3;margin-top:8px}
+.attrs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:20px 0;border-top:1px solid #2C3752;border-bottom:1px solid #2C3752}
+.attrs .meta{margin-bottom:8px}
+.attrs .val{font-size:17px}
+.d5{display:flex;gap:6px;margin-top:6px}
+.d5 i{width:12px;height:12px;border-radius:50%;border:1.5px solid #5B6472}
+.d5 i.f{background:#fff;border-color:#fff}
+.d5.o i.f{background:var(--or);border-color:var(--or)}
+.pf .cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.pf p{margin:6px 0 0;color:#fff}
+.pf ul{margin:8px 0 0;padding:0;list-style:none}
+.pf li{padding:6px 0 6px 18px;position:relative}
+.pf li::before{content:"";position:absolute;left:0;top:15px;width:6px;height:6px;border-radius:50%;background:#7D8EA2}
+.pf li.up::before{background:var(--or)}
+.pf li small{color:#B3BDC7;margin-left:6px}
+.go{margin-top:28px;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border-radius:4px;border:0;background:var(--or);color:var(--navy);font-size:13px;font-weight:500}
+.go:hover{background:#fff}
+.flag{font-size:12px;color:#7D8EA2;margin-top:16px}
+.foot{margin-top:80px;font-size:13px;color:#7D8EA2}
+@media(max-width:900px){.px{grid-template-columns:1fr}.pf .cols{grid-template-columns:1fr}}
+@media(max-width:520px){.attrs{grid-template-columns:1fr 1fr}.pf{padding:24px}}
+</style>
+<section class="vals dots" id="people">
+ <div class="wrap">
+  <div class="meta">The five sessions</div>
+  <h2>The framework, already applied to each of them</h2>
+  <p class="sub">A first read from the onboarding. Each profile is confirmed live in the opening minutes.</p>
+  <div class="px">
+   <div class="names" id="names" role="tablist" aria-label="Executives"></div>
+   <div id="pf" role="tabpanel"></div>
+  </div>
+  <p class="foot">Draft · December 2026 · Profiles are first guesses from the onboarding; scenarios are working samples, to be prepared with the Dior Data &amp; AI team.</p>
+ </div>
+</section>
+
+<script>
+{
+const COMMON=[
+ ["0:00 · 5 min","Their experience","How do they use AI today? What do they find useful?","No keyboard yet. We listen and read their level."],
+ ["0:05 · 10 min","MAIA or Copilot?","An intro to both tools and what sets them apart: mostly connectors, and features like Agent Builder. Shown through use cases.","What’s next: Claude, and the AI Champions."],
+ ["0:15 · 10 min","Context","Why context matters. One prompt shown twice: on its own, then with a document.","Where context comes from, how to bring it in, and what not to share."],
+ ["0:25 · 15 min","Prompting","They prompt on a simple task. We give tips based on what they already do.","Then they try again with the tips. We finish with the prompt library."]
+];
+const END=[
+ ["1:30 · 10 min","Save it","Saved in Prompt Studio or as a Copilot agent.","Ready to run on Monday."],
+ ["1:40 · 5 to 20 min","The other tool, and tricks","A short look at the tool they did not use, then a few tricks: scheduled prompts and skills in Copilot, Styles Studio and favorites in MAIA.","Flexible: it stretches to fill spare time and keep the energy up."],
+ ["1:45 · 15 min","Close","They run their assistant on something real and name one use for next week.","Their feedback feeds the Train-the-Trainer."]
+];
+const LV=["Starter","Practitioner","Advanced"];
+const SC={
+ maia:[
+  [["Report to one page","A long report becomes a one-page brief and the five hardest questions.","From report to decision faster"],["Written for Paris","A note adapted for headquarters: translated, tone and format adjusted.","Smoother exchanges with HQ"],["Talking points","Notes turned into talking points for a meeting.","Ready in minutes"]],
+  [["A one-click routine","A recurring task saved as a prompt in Prompt Studio.","Their weekly task, automated"],["A message in my voice","A note to their team, then their style saved in Styles Studio.","Drafts that sound like them"],["Ask me first","The AI interviews them before writing a brief.","Briefs that need no rework"]],
+  [["Board member","A multistep prompt that questions, critiques, then rewrites.","A sparring partner for big calls"],["From notes to deck","Rough notes turned into a structured deck.","A first deck in minutes"],["House style","Their own style and prompt, shared as a team template.","Their team works the same way"]]
+ ],
+ copilot:[
+  [["Missed meeting","A Teams meeting turned into decisions, owners and a follow-up email.","A recap after every meeting","teams outlook"],["Inbox triage","What needs them this week, what to delegate, two drafts.","Less time sorting","outlook"],["Find it for me","“What did my team decide about X?” across mail and chats.","Answers without asking around","outlook teams"]],
+  [["Prep my next meeting","A brief from emails, files and past meetings with the attendees.","Walk in prepared","outlook teams word powerpoint"],["Monday brief","One page from calendar, inbox and Teams.","One page to start the week","outlook teams"],["Review partner","A deck or Excel file summarised, with the hard questions.","From file to decision faster","powerpoint excel"]],
+  [["Board member agent","An agent fed with their strategy files that challenges any plan.","A first agent for decisions","word powerpoint excel"],["Set a tone","A Copilot skill that writes in their voice, learned from their sent emails. Copilot applies it automatically.","Drafts that sound like them, everywhere","outlook"],["Their champions’ agent","An agent built by Dior AI champions, adapted to them.","Their team’s work, in their hands","teams"]]
+ ]
+};
+const PEOPLE=[
+ {n:"Olivier Teboul",r:"CEO, Dior Parfums North America",tool:"copilot",lv:3,cu:4,known:"Kept his Copilot licence. Responds to concrete, practical uses.",angle:"Fast pace, on his own week. Little theory.",sc:[["Monday brief"],["Prep my next meeting"],["Board member agent",1]]},
+ {n:"Greg Hui",r:"Marketing",tool:"copilot",lv:4,cu:5,known:"Already built things in Copilot that helped his team.",angle:"Skip the basics. Leave with an agent his team can use.",sc:[["Board member agent"],["Their champions’ agent"],["Set a tone"]]},
+ {n:"Loïc Bergeon",r:"HR",tool:"copilot",lv:3,cu:3,known:"Has Copilot. Level not known yet.",angle:"Easy and advanced versions ready; the opening decides.",sc:[["Prep my next meeting"],["Review partner"],["Set a tone",1]]},
+ {n:"Brynn Garner",r:"ExCo member",tool:"maia",lv:2,cu:3,known:"Gave her Copilot licence to her team.",angle:"MAIA track, with Copilot shown as inspiration.",sc:[["Report to one page"],["Talking points"],["A message in my voice",1]]},
+ {n:"Marie Rocha",r:"Legal & PR",tool:"maia",lv:2,cu:2,known:"Copilot licence to confirm. Probably less hands-on day to day.",angle:"Legal and communications review, very guided.",sc:[["Report to one page"],["Written for Paris"]],tbc:1}
+];
+const band=l=>l<=2?0:l===3?1:2;
+const S={tool:null,lvl:1,cur:false,who:0};
+const $=i=>document.getElementById(i);
+const station=(r,i)=>`<div class="st" style="--c:${i%2?2:1};--a:${i%2?"left":"right"}"><span class="node"></span><div class="card"><div class="meta">${r[0]}</div><h3>${r[1]}</h3><p>${r[2]}${r[3]?`<span class="tw">${r[3]}</span>`:""}</p></div></div>`;
+$("common").innerHTML=COMMON.map(station).join("");
+$("end").innerHTML=END.map((r,i)=>station(r,i+1)).join("");
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("on")}),{rootMargin:"0px 0px -25% 0px"});
+document.querySelectorAll(".st").forEach(n=>io.observe(n));
+if(matchMedia("(prefers-reduced-motion:reduce)").matches)document.querySelectorAll(".st").forEach(n=>n.classList.add("on"));
+
+function paint(){
+ const or="#FF6436",ln=getComputedStyle(document.documentElement).getPropertyValue("--line").trim()||"#B3BDC7";
+ const set=(id,on,dim)=>{const p=$(id);p.style.stroke=on?or:ln;p.style.opacity=dim?.35:1};
+ const m=S.tool==="maia",c=S.tool==="copilot";
+ set("pm",m,c);set("pc",c,m);set("mm",m,c);set("mc",c,m);
+ ["maia","copilot"].forEach(t=>{const b=$("b-"+t);b.setAttribute("aria-pressed",S.tool===t);b.classList.toggle("dim",!!S.tool&&S.tool!==t)});
+ $("hint").style.display=S.tool?"none":"block";
+ $("branch").classList.toggle("on",!!S.tool);
+ if(!S.tool)return;
+ $("bt").textContent=(S.tool==="maia"?"MAIA":"Copilot")+" · "+LV[S.lvl];
+ $("lvl").innerHTML=LV.map((l,i)=>(i?"<b></b>":"")+`<button class="lv" data-l="${i}" aria-pressed="${S.lvl===i}"><i></i><span>${l}</span></button>`).join("");
+ $("cur").setAttribute("aria-pressed",S.cur);
+ const up=S.cur&&S.lvl<2;
+ const list=SC[S.tool][S.lvl].slice(0,up?2:3).map(s=>[s,0]);
+ if(up)list.push([SC[S.tool][S.lvl+1][0],1]);
+ if(S.cur&&S.lvl===2)list[2]=[list[2][0],1];
+ $("sc").innerHTML=list.map(([s,u])=>`<div class="s${u?" up":""}"><div class="meta">${u?"One notch up":"Option"}</div><h4>${s[0]}</h4><p>${s[1]}</p>${s[3]?`<div class="apps" aria-label="Uses ${s[3]}"><span>Pulls from</span>${s[3].split(" ").map(a=>`<img src="icons/${a}.png" alt="${a}" title="${a}">`).join("")}</div>`:""}<div class="lw">Outcome: ${s[2]}</div></div>`).join("");
+}
+const dots=(n,o)=>`<span class="d5${o?" o":""}">${[1,2,3,4,5].map(i=>`<i class="${i<=n?"f":""}"></i>`).join("")}</span>`;
+const TN={maia:"MAIA",copilot:"Copilot"};
+function people(){
+ $("names").innerHTML=PEOPLE.map((p,i)=>`<button class="nm" role="tab" data-w="${i}" aria-selected="${S.who===i}"><b>${p.n}</b><small>${p.r}</small></button>`).join("");
+ const p=PEOPLE[S.who];
+ $("pf").innerHTML=`<div class="pf" key="${S.who}"><h3>${p.n}</h3><p class="role">${p.r}</p>
+ <div class="know"><div class="meta">What we know</div><p>${p.known}</p></div>
+ <div class="attrs"><div><div class="meta">Tool</div><div class="val">${TN[p.tool]}${p.tbc?" <small style='color:#B3BDC7'>to confirm</small>":""}</div></div><div><div class="meta">Level</div>${dots(p.lv)}</div><div><div class="meta">Curiosity</div>${dots(p.cu,1)}</div></div>
+ <div style="margin-top:24px"><div class="meta">Our angle</div><p>${p.angle}</p></div>
+ <div style="margin-top:24px"><div class="meta">Scenarios we prepare</div><ul>${p.sc.map(s=>`<li class="${s[1]?"up":""}">${s[0]}${s[1]?"<small>one notch up</small>":""}</li>`).join("")}</ul></div>
+ <button class="go" data-go="${S.who}">See ${p.n.split(" ")[0]}’s path on the fork ↑</button>
+ <p class="flag">First read, confirmed in the opening minutes of the session.</p></div>`;
+}
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ if(b.dataset.w){S.who=+b.dataset.w;people();window.claude?.hot?.snapshot?.(()=>S);return}
+ if(b.dataset.go){const p=PEOPLE[+b.dataset.go];S.tool=p.tool;S.lvl=band(p.lv);S.cur=p.cu>=4;paint();$("fork").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});return}
+ if(b.dataset.t){S.tool=b.dataset.t;paint();if(!e.detail||true)setTimeout(()=>$("branch").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"}),120)}
+ else if(b.dataset.l){S.lvl=+b.dataset.l;paint()}
+ else if(b.id==="cur"){S.cur=!S.cur;paint()}
+ window.claude?.hot?.snapshot?.(()=>S);
+});
+function start(d){if(d&&"tool" in d)Object.assign(S,d);paint();people()}
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
