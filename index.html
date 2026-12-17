@@ -282,7 +282,7 @@ document.addEventListener("click",e=>{
  const b=e.target.closest("button");if(!b)return;
  if(b.dataset.w){S.who=+b.dataset.w;people();window.claude?.hot?.snapshot?.(()=>S);return}
  if(b.dataset.go){const p=PEOPLE[+b.dataset.go];S.tool=p.tool;S.lvl=band(p.lv);S.cur=p.cu>=4;paint();$("fork").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});return}
- if(b.dataset.t){S.tool=b.dataset.t;paint();if(!e.detail||true)setTimeout(()=>$("branch").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"}),120)}
+ if(b.dataset.t){S.tool=b.dataset.t;paint()}
  else if(b.dataset.l){S.lvl=+b.dataset.l;paint()}
  else if(b.id==="cur"){S.cur=!S.cur;paint()}
  window.claude?.hot?.snapshot?.(()=>S);
